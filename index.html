@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amy's Cryptid Field Guide | Port Gulf Hollow</title>
+  <meta name="description" content="A cryptid field guide kept by Amy, a raptor in Port Gulf Hollow. Sightings, folklore, and notes from the woods and the pier.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <p class="kicker">PORT GULF HOLLOW // FIELD NOTES</p>
+    <h1>CRYPTID FIELD GUIDE</h1>
+    <p class="sub">kept by Amy, somewhere between the pier and the cryptid woods</p>
+    <nav class="top-nav">
+      <a href="#entries">Entries</a>
+      <a href="#notebook">Notebook</a>
+      <a href="#trail-cam">Trail Cam</a>
+      <a href="#legend">Legend</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro panel">
+      <p>Hi! I am Amy. I keep this guide so I never forget a sighting, a rumor, or a weird smell near the trestle. Every entry is something I either saw, heard about from a reliable crab, or read about at the library and wanted to argue with. Tap a card to open it.</p>
+      <div class="filters" role="group" aria-label="Filter entries by region">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="local">Hollow Local</button>
+        <button class="filter" data-filter="gulf">Gulf and Coast</button>
+        <button class="filter" data-filter="world">Around the World</button>
+      </div>
+    </section>
+
+    <section id="entries" class="entries" aria-label="Cryptid entries">
+      <!-- cards are rendered by app.js -->
+    </section>
+
+    <section id="notebook" class="panel">
+      <h2>Notebook</h2>
+      <p class="hint">Sketch log, ink on the back of a bait receipt. Newest first.</p>
+      <ul class="notes" id="notes"></ul>
+    </section>
+
+    <section id="trail-cam" class="panel">
+      <h2>Trail Cam Log</h2>
+      <p>The camera sits at the path edge, aimed at the pine gap. Pine needles counted beside the gap: <strong>214</strong> (recount Sunday). Nothing has walked through yet, except one very confident heron.</p>
+      <div class="cam-screen" role="img" aria-label="Static trail camera view of a pine gap">
+        <div class="cam-grid"></div>
+        <span class="cam-label">CAM 01 // PINE GAP // NIGHT</span>
+        <span class="cam-rec">REC</span>
+      </div>
+    </section>
+
+    <section id="legend" class="panel">
+      <h2>How I Rate Things</h2>
+      <ul class="legend-list">
+        <li><span class="tag tag-local">Local</span> Heard it from someone in town, or saw it myself near the water.</li>
+        <li><span class="tag tag-gulf">Gulf</span> Coast and bayou stories, or things that swim in the gulf.</li>
+        <li><span class="tag tag-world">World</span> Folklore from far away. Always treated with respect.</li>
+      </ul>
+      <p class="hint">A note on respect: some beings in Indigenous traditions are sacred or ceremonial. I do not treat them as monsters or as jokes. Where a story has roots like that, I say so.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Made by Amy. Find more of my work at <a href="https://amys.town" target="_blank" rel="noopener">amys.town</a></p>
+    <p class="tiny">Static page. No trackers. Fonts from Google Fonts.</p>
+  </footer>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Close">X</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
